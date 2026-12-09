@@ -1,0 +1,7 @@
+{
+  "name": "Nuricha - TikTok to WhatsApp Commerce & Order Automation",
+  "description": "Turn TikTok views into paying customers with automated WhatsApp commerce, real-time order tracking, and merchant dashboard integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
